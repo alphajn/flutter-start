@@ -1,0 +1,24 @@
+# 本文件用于配置 Dart 分析器（analyzer），它会静态分析 Dart 代码以
+# 检查错误、警告和 lint 规则。
+#
+# 分析器发现的问题会在支持 Dart 的 IDE（https://dart.dev/tools#ides-and-editors）
+# 的界面中显示。你也可以通过命令行运行 `flutter analyze` 来调用分析器。
+
+# 下面一行为 Flutter 应用、包和插件激活一组推荐的 lint 规则，旨在
+# 鼓励良好的编码实践。
+include: package:flutter_lints/flutter.yaml
+
+linter:
+  # 本项目应用的 lint 规则可以在下面的 sections 中自定义，既可以禁用
+  # 上面包含的 `package:flutter_lints/flutter.yaml` 中的规则，也可以启用
+  # 额外的规则。可用的 lint 列表及其文档见：https://dart.dev/lints。
+  #
+  # 与其在下方为整个项目禁用某个 lint 规则，也可以仅在某一行或某个 Dart
+  # 文件中使用 `// ignore: name_of_lint` 或 `// ignore_for_file: name_of_lint`
+  # 来抑制该 lint。
+  rules:
+    # avoid_print: false  # Uncomment to disable the `avoid_print` rule
+    # prefer_single_quotes: true  # Uncomment to enable the `prefer_single_quotes` rule
+
+# 关于此文件的更多信息，请参阅：
+# https://dart.dev/guides/language/analysis-options

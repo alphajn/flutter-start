@@ -1,0 +1,15 @@
+{
+  "[dart]": {
+    // 确保对 Dart 文件启用保存时格式化
+    "editor.formatOnSave": true,
+    // 推荐：启用保存时自动修复与自动整理导入
+    "editor.codeActionsOnSave": {
+      // 将 source.fixAll 设为 "always" 以启用所有可用的修复（包括 dart 的修复）
+      "source.fixAll": "always",
+      // 自动整理导入（使用字符串值以兼容此工作区的 schema）
+      "source.organizeImports": "always"
+    },
+    // 指定 Dart 的默认格式化器（通常由 Dart/Flutter 插件提供）
+    "editor.defaultFormatter": "Dart-Code.dart-code"
+}
+}
